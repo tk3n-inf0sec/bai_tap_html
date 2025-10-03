@@ -1,0 +1,88 @@
+<!-- Bài tập 10: 
+Thực hành tạo một trang web cơ bản với form 
+khảo sát về ITviec Blog theo mẫu sau:  -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<style>
+    h1{
+        text-align: center;
+        color: black;
+    }
+    form{
+        background-color: white;
+        
+        box-shadow: 2px 5px 10px rgba(0, 0, 0, 0.5);
+        padding: 10px;
+        margin-left: 20%;
+        margin-right: 20%;
+    }
+    #submit{
+        background-color: #05C56B;
+        color: black;
+        
+        width: 100%;
+        
+    }
+
+    #te,#nghe-nghiep, .fe{
+        width: 98%;
+        
+    }
+</style>
+      
+
+
+</head>
+<body style="background-color: #EE5FB7;">
+    <h1>Biểu mẫu khảo sát ITviec</h1>
+    <form action="https://www.w3schools.com/action_page.php" method="post">
+        <label for="hoten">Họ tên</label> <br>
+        <input type="text" id="hoten" name="hoten" class="fe"><br>
+        <br>
+        <label for="email">Email</label> <br>
+        <input type="email" id="email" name="email" class="fe"> <br>
+        <br>
+        <label for="tuoi">Tuổi</label> <br>
+        <input type="number" id="tuoi" name="tuoi" class="fe"> <br>
+        <br>
+        <label for="nghe-nghiep">Hiện tại bạn đang là?</label> <br>
+        <select name="nghe-nghiep" id="nghe-nghiep"> 
+            <option value="sinh-vien">Sinh viên</option>
+            <option value="nhan-vien-van-phong">Nhân viên văn phòng</option>
+            <option value="freelancer">Freelancer</option>
+            <option value="khac">Khác</option> <br>
+        </select><br>
+        <br>
+        <label for="it">Bạn sẽ giới thiệu ITviec với bạn bè chứ?</label><br>
+        <input type="radio" name="it" value="yes">Có<br>
+        <input type="radio" name="it" value="no">Không <br>
+        <input type="radio" name="it" value="maybe">Có thể<br>
+
+        <br>
+        <label for="">Ngôn ngữ lập trình và Framework bạn đã biết? (Có thể chọn nhiều đáp án)</label><br>
+        <input type="checkbox" name="ngon-ngu" value="C">C<br>
+        <input type="checkbox" name="ngon-ngu" value="C++">C++<br>
+        <input type="checkbox" name="ngon-ngu" value="C#">C#<br>
+
+        <br>
+        <label for="">Bạn có câu hỏi gì cho ITviec không?</label><br>
+        <textarea placeholder="Enter your comment here" id="te" ></textarea><br>
+        <br>
+        <br>
+        <input type="submit" name="" id="submit">
+        <br>
+        <br>
+        
+
+
+    </form>
+</body>
+</html>
